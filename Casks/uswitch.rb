@@ -4,7 +4,7 @@ cask "uswitch" do
 
   url "https://github.com/nunoh/uSwitch/releases/download/v#{version}/uSwitch-v#{version}-arm64.dmg"
   name "uSwitch"
-  desc "Tiny window switcher with window thumbnails"
+  desc "Tiny window switcher with live thumbnails"
   homepage "https://github.com/nunoh/uSwitch"
 
   depends_on arch: :arm64
