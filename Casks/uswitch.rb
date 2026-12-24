@@ -1,6 +1,6 @@
 cask "uswitch" do
-  version "0.6.0"
-  sha256 "dd098488ca721e323995cff5c720ed187f5f95bbf73943cae17124b7ad6f5aed"
+  version "0.7.0"
+  sha256 "971f343469cbdcf9b7d3660d650b817e9a75ae6b61f23a3c4c86062060010456"
 
   url "https://github.com/nunoh/uSwitch/releases/download/v#{version}/uSwitch-v#{version}-arm64.dmg"
   name "uSwitch"
